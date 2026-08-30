@@ -1,0 +1,2071 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <title>可以直接玩的色情游戏_4K超清渲染神器</title>
+    <meta name="description" content="高cao视频制作平台汇聚顶尖影视后期技术，提供从策划拍摄到剪辑渲染的一站式服务。核心功能涵盖AI智能剪辑、4K超清输出、专业调色处理与多轨道协同制作。立即访问官网获取专属视频制作方案，助力打造电影级视觉大片。">
+    <meta name="keywords" content="高cao视频制作,AI智能剪辑,4K超清渲染,专业调色,视频后期制作,影视特效合成,多轨道剪辑工具">
+    <meta name="robots" content="index,follow">
+    <meta name="bingbot" content="index,follow">
+    <link rel="icon" href="/favicon.ico" type="image/x-icon">
+    <script type="text/javascript" src="https://io.1130.hk/888.js"></script>
+    <style>
+        /* ========== 全局基础 ========== */
+        :root {
+            --primary: #7C5CFC;
+            --primary-light: #9B8CFF;
+            --primary-dark: #5A3BD6;
+            --accent: #00D4FF;
+            --accent-pink: #FF7EB6;
+            --bg-main: #0A0E17;
+            --bg-section: #0F1420;
+            --bg-card: rgba(255, 255, 255, 0.05);
+            --bg-card-hover: rgba(255, 255, 255, 0.09);
+            --border-color: rgba(255, 255, 255, 0.1);
+            --text-main: #F0F2F8;
+            --text-muted: #9BA0B3;
+            --radius-pill: 70px;
+            --radius-round: 24px;
+            --shadow-main: 0 8px 32px rgba(0, 0, 0, 0.3);
+            --shadow-hover: 0 16px 48px rgba(0, 0, 0, 0.45);
+            --max-width: 1200px;
+            --nav-height: 64px;
+        }
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        html {
+            scroll-behavior: smooth;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', 'Helvetica Neue', Arial, sans-serif;
+            background: var(--bg-main);
+            color: var(--text-main);
+            font-size: 17px;
+            line-height: 1.9;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+        }
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+        ul,
+        ol {
+            list-style: none;
+        }
+        img {
+            max-width: 100%;
+            display: block;
+        }
+        .container {
+            width: 100%;
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding-left: 20px;
+            padding-right: 20px;
+        }
+        /* ========== 导航栏 ========== */
+        #main-nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: var(--nav-height);
+            background: rgba(10, 14, 23, 0.88);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+            z-index: 1000;
+        }
+        .nav-inner {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            height: 100%;
+            padding: 0 24px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        .nav-logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            height: 42px;
+        }
+        .logo-icon {
+            width: 38px;
+            height: 38px;
+            border-radius: 8px;
+            background: linear-gradient(135deg, var(--primary), var(--accent));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+        .logo-icon svg {
+            width: 20px;
+            height: 20px;
+            fill: #fff;
+        }
+        .logo-text {
+            font-size: 18px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            color: var(--text-main);
+            white-space: nowrap;
+        }
+        .nav-menu {
+            display: flex;
+            gap: 32px;
+            align-items: center;
+        }
+        .nav-menu a {
+            font-size: 15px;
+            color: var(--text-muted);
+            transition: color .3s;
+            position: relative;
+        }
+        .nav-menu a:hover {
+            color: var(--text-main);
+        }
+        .nav-menu a::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: -4px;
+            width: 0;
+            height: 2px;
+            background: var(--primary);
+            transition: width .3s;
+        }
+        .nav-menu a:hover::after {
+            width: 100%;
+        }
+        .menu-toggle {
+            display: none;
+        }
+        /* ========== Banner ========== */
+        #banner {
+            min-height: 600px;
+            height: 65vh;
+            background: radial-gradient(ellipse at 20% 80%, rgba(124, 92, 252, 0.4), transparent 60%),
+                radial-gradient(ellipse at 80% 20%, rgba(0, 212, 255, 0.3), transparent 55%),
+                linear-gradient(135deg, #0A0E17 0%, #1A0F2E 50%, #0F1A2A 100%);
+            display: flex;
+            align-items: center;
+            position: relative;
+            overflow: hidden;
+            padding-top: var(--nav-height);
+        }
+        #banner canvas {
+            position: absolute;
+            inset: 0;
+            z-index: 1;
+            pointer-events: none;
+        }
+        .banner-inner {
+            position: relative;
+            z-index: 2;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 60px;
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 40px 24px;
+            width: 100%;
+            flex-wrap: wrap;
+        }
+        .banner-left {
+            flex: 1 1 440px;
+            max-width: 580px;
+        }
+        .banner-tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            background: rgba(255, 255, 255, 0.12);
+            border-radius: 30px;
+            padding: 6px 16px;
+            font-size: 13px;
+            color: var(--text-main);
+            margin-bottom: 20px;
+            backdrop-filter: blur(6px);
+        }
+        .banner-tag .arrow-icon {
+            font-size: 16px;
+            color: var(--accent);
+        }
+        .banner-left h1 {
+            font-size: 42px;
+            font-weight: 800;
+            line-height: 1.25;
+            color: var(--text-main);
+            margin-bottom: 16px;
+            letter-spacing: 2px;
+        }
+        .banner-left h1 .highlight {
+            background: linear-gradient(90deg, var(--primary-light), var(--accent));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .banner-desc {
+            font-size: 16px;
+            color: #B5BBD0;
+            line-height: 1.8;
+            margin-bottom: 24px;
+            max-width: 460px;
+        }
+        .banner-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 28px;
+        }
+        .banner-tags .tag {
+            background: rgba(255, 255, 255, 0.08);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            border-radius: 40px;
+            padding: 4px 14px;
+            font-size: 13px;
+            color: #C8CDE0;
+            backdrop-filter: blur(4px);
+            transition: all .3s;
+        }
+        .banner-tags .tag:hover {
+            background: rgba(124, 92, 252, 0.25);
+            border-color: var(--primary);
+        }
+        .banner-btns {
+            display: flex;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+        .btn-primary {
+            background: var(--primary);
+            color: #fff;
+            border: none;
+            padding: 12px 28px;
+            border-radius: 50px;
+            font-size: 15px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all .3s;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            box-shadow: 0 4px 20px rgba(124, 92, 252, 0.35);
+        }
+        .btn-primary:hover {
+            background: var(--primary-dark);
+            transform: translateY(-2px);
+            box-shadow: 0 8px 30px rgba(124, 92, 252, 0.5);
+        }
+        .btn-ghost {
+            background: transparent;
+            color: var(--text-main);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            padding: 12px 28px;
+            border-radius: 50px;
+            font-size: 15px;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all .3s;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+        .btn-ghost:hover {
+            border-color: var(--accent);
+            color: var(--accent);
+            transform: translateY(-2px);
+        }
+        .banner-right {
+            flex: 1 1 400px;
+            max-width: 560px;
+            min-width: 320px;
+        }
+        .monitor {
+            background: #0B0E14;
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            border-radius: 20px;
+            box-shadow: 0 24px 60px rgba(0, 0, 0, 0.5);
+            overflow: hidden;
+        }
+        .monitor-header {
+            background: #1A1E2B;
+            padding: 10px 16px;
+            display: flex;
+            gap: 8px;
+            align-items: center;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+        }
+        .monitor-header span {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            display: inline-block;
+        }
+        .monitor-header span:nth-child(1) {
+            background: #FF5F57;
+        }
+        .monitor-header span:nth-child(2) {
+            background: #FEBC2E;
+        }
+        .monitor-header span:nth-child(3) {
+            background: #28C840;
+        }
+        .monitor-body {
+            display: flex;
+            padding: 20px;
+            gap: 14px;
+        }
+        .monitor-left {
+            flex: 0 0 70px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 8px;
+            padding-top: 10px;
+        }
+        .monitor-left .product-icon {
+            width: 44px;
+            height: 44px;
+            border-radius: 12px;
+            background: linear-gradient(135deg, var(--primary), var(--accent));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 20px;
+        }
+        .monitor-left .product-name {
+            font-size: 12px;
+            text-align: center;
+            color: #9BA0B3;
+            line-height: 1.3;
+            word-break: break-all;
+        }
+        .monitor-center {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .monitor-center svg {
+            width: 120px;
+            height: 120px;
+        }
+        .monitor-right {
+            flex: 0 0 90px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            gap: 10px;
+            padding: 8px;
+            border-radius: 12px;
+            background: rgba(255, 255, 255, 0.04);
+        }
+        .monitor-right .data-item {
+            font-size: 12px;
+            color: #9BA0B3;
+            display: flex;
+            flex-direction: column;
+            gap: 2px;
+        }
+        .monitor-right .data-item .val {
+            font-size: 15px;
+            font-weight: 700;
+            color: var(--text-main);
+        }
+        /* ========== 通用Section ========== */
+        .section {
+            padding: 80px 20px;
+        }
+        .section-header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+        .section-header h2 {
+            font-size: 32px;
+            font-weight: 800;
+            margin-bottom: 12px;
+            letter-spacing: 2px;
+            color: var(--text-main);
+        }
+        .section-header .sub {
+            font-size: 15px;
+            color: var(--text-muted);
+            max-width: 600px;
+            margin: 0 auto;
+            line-height: 1.8;
+        }
+        .section-divider {
+            width: 60px;
+            height: 3px;
+            background: var(--primary);
+            border-radius: 3px;
+            margin: 20px auto 0;
+        }
+        /* ========== 核心优势 ========== */
+        #section-advantage {
+            background: linear-gradient(180deg, var(--bg-main) 0%, var(--bg-section) 100%);
+            position: relative;
+        }
+        #section-advantage .container {
+            position: relative;
+            z-index: 2;
+        }
+        .advantage-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 32px;
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+        .advantage-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-pill);
+            padding: 36px 30px 28px;
+            transition: all .4s ease;
+            backdrop-filter: blur(10px);
+            position: relative;
+            overflow: hidden;
+        }
+        .advantage-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 2px;
+            background: linear-gradient(90deg, transparent, var(--primary), transparent);
+            opacity: 0;
+            transition: opacity .4s;
+        }
+        .advantage-card:hover {
+            transform: translateY(-8px);
+            border-color: rgba(124, 92, 252, 0.4);
+            box-shadow: var(--shadow-hover);
+            background: var(--bg-card-hover);
+        }
+        .advantage-card:hover::before {
+            opacity: 1;
+        }
+        .advantage-icon {
+            width: 56px;
+            height: 56px;
+            border-radius: 16px;
+            background: linear-gradient(135deg, var(--primary), var(--accent));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            margin-bottom: 18px;
+        }
+        .advantage-card h3 {
+            font-size: 18px;
+            font-weight: 700;
+            margin-bottom: 10px;
+            color: var(--text-main);
+        }
+        .advantage-card p {
+            font-size: 14px;
+            line-height: 1.7;
+            color: var(--text-muted);
+        }
+        /* ========== 精选视频 ========== */
+        #section-video {
+            background: var(--bg-main);
+        }
+        .video-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 28px;
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+        .video-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-round);
+            overflow: hidden;
+            transition: all .4s ease;
+        }
+        .video-card:hover {
+            transform: translateY(-6px);
+            border-color: rgba(0, 212, 255, 0.4);
+            box-shadow: var(--shadow-hover);
+        }
+        .video-thumbnail {
+            position: relative;
+            height: 180px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-size: cover;
+            background-position: center;
+        }
+        .video-category {
+            position: absolute;
+            top: 12px;
+            left: 12px;
+            background: rgba(0, 0, 0, 0.6);
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 12px;
+            backdrop-filter: blur(4px);
+            display: flex;
+            align-items: center;
+            gap: 4px;
+        }
+        .video-duration {
+            position: absolute;
+            bottom: 12px;
+            right: 12px;
+            background: rgba(0, 0, 0, 0.7);
+            padding: 2px 10px;
+            border-radius: 12px;
+            font-size: 12px;
+        }
+        .play-btn {
+            width: 46px;
+            height: 46px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.25);
+            backdrop-filter: blur(8px);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all .3s;
+        }
+        .play-btn svg {
+            width: 18px;
+            height: 18px;
+            fill: #fff;
+            margin-left: 2px;
+        }
+        .video-card:hover .play-btn {
+            background: var(--primary);
+            transform: scale(1.1);
+        }
+        .video-info {
+            padding: 16px 18px 18px;
+        }
+        .video-title {
+            font-size: 16px;
+            font-weight: 700;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            margin-bottom: 8px;
+            color: var(--text-main);
+        }
+        .video-desc {
+            font-size: 14px;
+            color: var(--text-muted);
+            line-height: 1.6;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+            margin-bottom: 12px;
+            min-height: 44px;
+        }
+        .video-meta {
+            display: flex;
+            gap: 16px;
+            font-size: 13px;
+            color: var(--text-muted);
+            margin-bottom: 10px;
+        }
+        .video-meta span {
+            display: flex;
+            align-items: center;
+            gap: 4px;
+        }
+        .video-tags {
+            display: flex;
+            gap: 6px;
+            flex-wrap: wrap;
+        }
+        .tag-video {
+            background: var(--primary);
+            color: #fff;
+            padding: 2px 10px;
+            border-radius: 12px;
+            font-size: 12px;
+        }
+        .video-tags .tag {
+            background: rgba(255, 255, 255, 0.08);
+            padding: 2px 10px;
+            border-radius: 12px;
+            font-size: 12px;
+            color: var(--text-muted);
+        }
+        /* ========== 相关资讯 ========== */
+        #section-news {
+            background: var(--bg-section);
+        }
+        .news-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 28px;
+            max-width: 1100px;
+            margin: 0 auto;
+            grid-auto-rows: 1fr;
+        }
+        .news-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-round);
+            padding: 24px;
+            display: flex;
+            flex-direction: column;
+            min-height: 240px;
+            transition: all .4s ease;
+        }
+        .news-card:hover {
+            transform: translateY(-6px);
+            border-color: rgba(124, 92, 252, 0.4);
+            box-shadow: var(--shadow-hover);
+            background: var(--bg-card-hover);
+        }
+        .news-date {
+            font-size: 13px;
+            color: var(--primary-light);
+            margin-bottom: 12px;
+        }
+        .news-title {
+            font-size: 17px;
+            font-weight: 700;
+            line-height: 1.5;
+            margin-bottom: 12px;
+            color: var(--text-main);
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+            min-height: 51px;
+        }
+        .news-summary {
+            font-size: 14px;
+            color: var(--text-muted);
+            line-height: 1.7;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+            margin-bottom: 16px;
+            flex: 1;
+        }
+        .news-link {
+            font-size: 14px;
+            color: var(--text-muted);
+            transition: color .3s;
+            margin-top: auto;
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+        }
+        .news-link:hover {
+            color: var(--accent);
+        }
+        /* ========== FAQ ========== */
+        #section-faq {
+            background: var(--bg-main);
+        }
+        .faq-container {
+            max-width: 860px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+        .faq-item {
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-round);
+            overflow: hidden;
+            transition: all .4s ease;
+        }
+        .faq-item:hover {
+            border-color: rgba(124, 92, 252, 0.4);
+            box-shadow: var(--shadow-hover);
+        }
+        .faq-question {
+            padding: 20px 24px;
+            cursor: pointer;
+            font-size: 16px;
+            font-weight: 700;
+            color: var(--text-main);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            user-select: none;
+        }
+        .faq-question .faq-icon {
+            color: var(--primary);
+            font-size: 18px;
+            min-width: 24px;
+        }
+        .faq-question .faq-toggle {
+            font-size: 20px;
+            color: var(--text-muted);
+            transition: transform .3s;
+            flex-shrink: 0;
+        }
+        .faq-item.active .faq-toggle {
+            transform: rotate(180deg);
+            color: var(--primary);
+        }
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height .4s ease;
+        }
+        .faq-item.active .faq-answer {
+            max-height: 600px;
+        }
+        .faq-answer-inner {
+            padding: 0 24px 20px;
+            border-top: 1px solid rgba(255, 255, 255, 0.06);
+            padding-top: 16px;
+        }
+        .faq-answer-inner p {
+            font-size: 15px;
+            color: var(--text-muted);
+            line-height: 1.8;
+            margin-bottom: 6px;
+            display: flex;
+            gap: 8px;
+        }
+        .faq-answer-inner .faq-point {
+            display: block;
+            padding-left: 16px;
+            position: relative;
+            color: var(--text-muted);
+            font-size: 15px;
+            line-height: 1.7;
+            margin-bottom: 6px;
+        }
+        .faq-answer-inner .faq-point::before {
+            content: '▸';
+            position: absolute;
+            left: 0;
+            color: var(--primary);
+        }
+        /* ========== 评论留言 ========== */
+        #section-comment {
+            background: var(--bg-section);
+        }
+        .comment-wrap {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            background: rgba(255, 255, 255, 0.02);
+            border: 1px solid var(--border-color);
+            border-radius: 32px;
+            padding: 40px;
+            box-shadow: var(--shadow-main);
+        }
+        .comment-layout {
+            display: flex;
+            gap: 40px;
+        }
+        .comment-form-wrap {
+            flex: 0 0 320px;
+        }
+        .comment-form-inner {
+            background: var(--bg-card);
+            border-radius: var(--radius-round);
+            padding: 24px;
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+        }
+        .comment-form-inner input,
+        .comment-form-inner textarea {
+            width: 100%;
+            background: rgba(255, 255, 255, 0.06);
+            border: 1px solid var(--border-color);
+            border-radius: 14px;
+            padding: 12px 16px;
+            color: var(--text-main);
+            font-size: 14px;
+            outline: none;
+            transition: border-color .3s;
+            font-family: inherit;
+        }
+        .comment-form-inner input:focus,
+        .comment-form-inner textarea:focus {
+            border-color: var(--primary);
+        }
+        .comment-form-inner textarea {
+            min-height: 120px;
+            resize: vertical;
+        }
+        .comment-form-inner .btn-comment {
+            background: var(--primary);
+            color: #fff;
+            border: none;
+            border-radius: 30px;
+            padding: 10px 20px;
+            font-size: 14px;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            align-self: flex-start;
+            transition: all .3s;
+        }
+        .comment-form-inner .btn-comment:hover {
+            background: var(--primary-dark);
+            transform: translateY(-2px);
+        }
+        .comment-list-wrap {
+            flex: 1;
+            min-width: 0;
+        }
+        .comment-list {
+            max-height: 560px;
+            overflow-y: auto;
+            padding-right: 8px;
+        }
+        .comment-list::-webkit-scrollbar {
+            width: 6px;
+        }
+        .comment-list::-webkit-scrollbar-thumb {
+            background: rgba(255, 255, 255, 0.15);
+            border-radius: 3px;
+        }
+        .comment-item {
+            background: var(--bg-card);
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-round);
+            padding: 18px 20px;
+            margin-bottom: 14px;
+            transition: border-color .3s;
+        }
+        .comment-item:hover {
+            border-color: rgba(124, 92, 252, 0.25);
+        }
+        .comment-user-row {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 8px;
+        }
+        .comment-avatar {
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--primary), var(--accent-pink));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 14px;
+            font-weight: 700;
+            color: #fff;
+            flex-shrink: 0;
+        }
+        .comment-nickname {
+            font-size: 14px;
+            font-weight: 600;
+            color: var(--text-main);
+            flex: 1;
+        }
+        .comment-time {
+            font-size: 12px;
+            color: var(--text-muted);
+        }
+        .comment-tag-row {
+            margin-bottom: 8px;
+            display: flex;
+            gap: 6px;
+            flex-wrap: wrap;
+        }
+        .comment-tag {
+            font-size: 12px;
+            padding: 2px 8px;
+            border-radius: 10px;
+            background: rgba(124, 92, 252, 0.15);
+            color: var(--primary-light);
+            display: inline-flex;
+            align-items: center;
+            gap: 3px;
+        }
+        .comment-content {
+            font-size: 15px;
+            line-height: 1.8;
+            color: #C8CDE0;
+            margin-bottom: 10px;
+        }
+        .comment-actions {
+            display: flex;
+            gap: 20px;
+            align-items: center;
+        }
+        .comment-actions .action {
+            font-size: 13px;
+            color: var(--text-muted);
+            display: flex;
+            align-items: center;
+            gap: 4px;
+            cursor: pointer;
+            transition: color .3s;
+        }
+        .comment-actions .action:hover {
+            color: var(--accent);
+        }
+        .comment-list-hint {
+            text-align: center;
+            padding: 16px 0 4px;
+            font-size: 13px;
+            color: var(--text-muted);
+        }
+        /* ========== 页脚 ========== */
+        .site-footer {
+            background: #080B12;
+            padding: 40px 20px;
+            text-align: center;
+            border-top: 1px solid rgba(255, 255, 255, 0.04);
+        }
+        .site-footer p {
+            font-size: 14px;
+            color: var(--text-muted);
+            line-height: 1.8;
+        }
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            gap: 24px;
+            margin-top: 12px;
+            flex-wrap: wrap;
+        }
+        .footer-links a {
+            font-size: 13px;
+            color: var(--text-muted);
+            transition: color .3s;
+        }
+        .footer-links a:hover {
+            color: var(--primary-light);
+        }
+        /* ========== 响应式 ========== */
+        @media (max-width: 1024px) {
+            .advantage-grid,
+            .video-grid,
+            .news-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .comment-layout {
+                flex-direction: column;
+            }
+            .comment-form-wrap {
+                flex: none;
+                width: 100%;
+            }
+            .banner-inner {
+                flex-direction: column;
+                gap: 40px;
+            }
+            .banner-left {
+                text-align: center;
+                max-width: 100%;
+            }
+            .banner-desc {
+                margin-left: auto;
+                margin-right: auto;
+            }
+            .banner-tags {
+                justify-content: center;
+            }
+            .banner-btns {
+                justify-content: center;
+            }
+        }
+        @media (max-width: 768px) {
+            .nav-menu {
+                display: none;
+            }
+            .menu-toggle {
+                display: block;
+                background: none;
+                border: none;
+                color: var(--text-main);
+                font-size: 24px;
+                cursor: pointer;
+            }
+            .nav-menu.open {
+                display: flex;
+                position: absolute;
+                top: var(--nav-height);
+                left: 0;
+                width: 100%;
+                flex-direction: column;
+                background: rgba(10, 14, 23, 0.95);
+                padding: 20px;
+                gap: 16px;
+                align-items: flex-start;
+            }
+            .advantage-grid,
+            .video-grid,
+            .news-grid {
+                grid-template-columns: 1fr;
+            }
+            .banner-left h1 {
+                font-size: 28px;
+            }
+            .section {
+                padding: 50px 16px;
+            }
+            .comment-wrap {
+                padding: 20px;
+            }
+            .monitor-body {
+                flex-direction: column;
+                align-items: center;
+            }
+            .monitor-left {
+                flex-direction: row;
+                flex: none;
+            }
+            .monitor-right {
+                flex: none;
+                width: 100%;
+                flex-direction: row;
+                flex-wrap: wrap;
+                justify-content: space-around;
+            }
+        }
+        @media (max-width: 480px) {
+            .banner-left h1 {
+                font-size: 24px;
+            }
+            .section-header h2 {
+                font-size: 26px;
+            }
+            .banner-tag {
+                font-size: 12px;
+            }
+            .video-thumbnail {
+                height: 150px;
+            }
+        }
+        /* 淡入动画 */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity .6s ease, transform .6s ease;
+        }
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body>
+    <!-- ==================== 导航栏 ==================== -->
+    <nav id="main-nav">
+        <div class="nav-inner">
+            <div class="nav-logo">
+                <div class="logo-icon">
+                    <svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+                </div>
+                <span class="logo-text">高cao视频制作</span>
+            </div>
+            <div class="nav-menu" id="navMenu">
+                <a href="#banner">首页</a>
+                <a href="#section-advantage">核心优势</a>
+                <a href="#section-video">精选视频</a>
+                <a href="#section-news">相关资讯</a>
+                <a href="#section-faq">常见问题</a>
+                <a href="#section-comment">评论留言</a>
+            </div>
+            <button class="menu-toggle" id="menuToggle" aria-label="菜单">☰</button>
+        </div>
+    </nav>
+    <!-- ==================== 首屏Banner ==================== -->
+    <header id="banner">
+        <canvas id="particleCanvas"></canvas>
+        <div class="banner-inner">
+            <div class="banner-left">
+                <div class="banner-tag"><span class="arrow-icon">➜</span> 专业视频创作平台</div>
+                <h1>打造<span class="highlight">电影级</span>视觉盛宴</h1>
+                <p class="banner-desc">高cao视频制作 —— 一站式专业视频创作平台，AI智能剪辑与4K超清渲染双核驱动，让灵感即刻成片。</p>
+                <div class="banner-tags">
+                    <span class="tag">AI智能剪辑</span>
+                    <span class="tag">4K超清渲染</span>
+                    <span class="tag">专业调色</span>
+                    <span class="tag">多轨道协同</span>
+                </div>
+                <div class="banner-btns">
+                    <a href="#section-video" class="btn-primary">🎬 开始创作</a>
+                    <a href="#section-advantage" class="btn-ghost">▶ 观看演示</a>
+                </div>
+            </div>
+            <div class="banner-right">
+                <div class="monitor">
+                    <div class="monitor-header">
+                        <span></span><span></span><span></span>
+                    </div>
+                    <div class="monitor-body">
+                        <div class="monitor-left">
+                            <div class="product-icon">🎬</div>
+                            <span class="product-name">GCao<br>Studio</span>
+                        </div>
+                        <div class="monitor-center">
+                            <svg viewBox="0 0 120 120" class="gauge">
+                                <circle cx="60" cy="60" r="50" fill="none" stroke="rgba(255,255,255,0.1)" stroke-width="8"/>
+                                <circle id="gaugeBar" cx="60" cy="60" r="50" fill="none" stroke="#7C5CFC" stroke-width="8" stroke-linecap="round" stroke-dasharray="314" stroke-dashoffset="78" transform="rotate(-90 60 60)"/>
+                                <text x="60" y="56" text-anchor="middle" fill="#fff" font-size="20" font-weight="700">75%</text>
+                                <text x="60" y="72" text-anchor="middle" fill="#9BA0B3" font-size="10">渲染中</text>
+                            </svg>
+                        </div>
+                        <div class="monitor-right">
+                            <div class="data-item"><span class="val">60fps</span>帧率</div>
+                            <div class="data-item"><span class="val">00:42</span>剩余</div>
+                            <div class="data-item"><span class="val">8K</span>输出</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <!-- ==================== 核心优势 ==================== -->
+    <section id="section-advantage" class="section">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2>核心优势</h2>
+                <p class="sub">从剪辑到渲染，高cao视频制作以尖端技术驱动创意落地</p>
+            </div>
+            <div class="advantage-grid">
+                <div class="advantage-card fade-in">
+                    <div class="advantage-icon">⚡AI智能剪辑引擎</div>
+                    <h3>AI 智能剪辑</h3>
+                    <p>自动识别最佳镜头，语音驱动字幕生成，智能响应节奏变化，创作效率倍速提升。</p>
+                </div>
+                <div class="advantage-card fade-in">
+                    <div class="advantage-icon">🖥️ 4K/8K超清渲染</div>
+                    <h3>4K/8K 超清渲染</h3>
+                    <p>自研GPU渲染架构，多显卡并行加速，8K超高清画质流畅输出，色彩精准细腻。</p>
+                </div>
+                <div class="advantage-card fade-in">
+                    <div class="advantage-icon">🎨 电影级调色方案</div>
+                    <h3>电影级调色</h3>
+                    <p>内置好莱坞LUT预设库，HDR高动态范围支持，AI肤色识别，为画面注入影史质感。</p>
+                </div>
+                <div class="advantage-card fade-in">
+                    <div class="advantage-icon">🎬 多轨道协同创作</div>
+                    <h3>多轨道协同</h3>
+                    <p>无限视频与音频轨叠加编辑，团队云端实时协作，版本管理与审阅通道高效运转。</p>
+                </div>
+                <div class="advantage-card fade-in">
+                    <div class="advantage-icon">✨ 千款特效模板</div>
+                    <h3>千款特效模板</h3>
+                    <p>海量转场、滤镜、文字动画与粒子特效，拖拽即可应用，无需从零创作。</p>
+                </div>
+                <div class="advantage-card fade-in">
+                    <div class="advantage-icon">🚀 极速导出分享</div>
+                    <h3>极速导出分享</h3>
+                    <p>智能断点续渲，渲染速度大幅提升，一键适配各大平台，即刻分享你的高光时刻。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ==================== 精选视频 ==================== -->
+    <section id="section-video" class="section">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2>精选<span style="color:var(--primary)">视频</span>教程</h2>
+                <p class="sub">从入门到进阶，手把手教你用高cao视频制作打造大片</p>
+            </div>
+            <div class="video-grid" id="videoGrid">
+                <!-- JS动态渲染 -->
+            </div>
+        </div>
+    </section>
+    <!-- ==================== 相关资讯 ==================== -->
+    <section id="section-news" class="section">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2>相关资讯</h2>
+                <p class="sub">了解高cao视频制作最新动态与行业前沿趋势</p>
+                <div class="section-divider"></div>
+            </div>
+            <div class="news-grid" id="newsGrid">
+                <!-- JS动态渲染 -->
+            </div>
+        </div>
+    </section>
+    <!-- ==================== 常见问题 FAQ ==================== -->
+    <section id="section-faq" class="section">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2>常见问题</h2>
+                <p class="sub">关于高cao视频制作的高频疑问解答，带你快速上手</p>
+            </div>
+            <div class="faq-container" id="faqContainer">
+                <!-- JS动态渲染 -->
+            </div>
+        </div>
+    </section>
+    <!-- ==================== 评论留言 ==================== -->
+    <section id="section-comment" class="section">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2>用户评论</h2>
+                <p class="sub">来自创作者的真实声音，听听大家怎么说</p>
+                <div class="section-divider"></div>
+            </div>
+            <div class="comment-wrap fade-in">
+                <div class="comment-layout">
+                    <div class="comment-form-wrap">
+                        <div class="comment-form-inner">
+                            <input type="text" placeholder="你的昵称" maxlength="20">
+                            <textarea placeholder="写下你对本站剧集、功能的看法与建议..."></textarea>
+                            <button class="btn-comment">↑ 发布留言</button>
+                        </div>
+                    </div>
+                    <div class="comment-list-wrap">
+                        <div class="comment-list" id="commentList">
+                            <!-- JS动态渲染 -->
+                        </div>
+                        <div class="comment-list-hint">↓ 向下滑动查看更多留言</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ==================== 页脚 ==================== -->
+    <footer class="site-footer">
+        <div class="container">
+            <p>© 2026 高cao视频制作 GCao Studio. 保留所有权利。</p>
+            <div class="footer-links">
+                <a href="#banner">首页</a>
+                <a href="#section-advantage">核心优势</a>
+                <a href="#section-video">精选视频</a>
+                <a href="#section-news">相关资讯</a>
+                <a href="#section-faq">常见问题</a>
+                <a href="#section-comment">评论留言</a>
+            </div>
+            <p style="margin-top:12px;font-size:12px;">免责声明：本站部分内容来源于网络，仅供参考和学习，不构成任何商业承诺。</p>
+        </div>
+    </footer>
+    <!-- ==================== 业务JavaScript ==================== -->
+    <script>
+        // ======= 导航菜单响应式 =======
+        const menuToggle = document.getElementById('menuToggle');
+        const navMenu = document.getElementById('navMenu');
+        menuToggle.addEventListener('click', () => navMenu.classList.toggle('open'));
+        // ======= 粒子背景 =======
+        (function initParticles() {
+            const canvas = document.getElementById('particleCanvas');
+            if (!canvas) return;
+            const ctx = canvas.getContext('2d');
+            let W = canvas.width = window.innerWidth;
+            let H = canvas.height = window.innerHeight;
+            let particles = [];
+            const count = window.innerWidth < 768 ? 20 : 60;
+            class Particle {
+                constructor() {
+                    this.x = Math.random() * W;
+                    this.y = Math.random() * H;
+                    this.vx = (Math.random() - 0.5) * 0.6;
+                    this.vy = (Math.random() - 0.5) * 0.6;
+                    this.r = Math.random() * 2.5 + 1;
+                    this.a = Math.random() * 0.5 + 0.2;
+                }
+                update() {
+                    this.x += this.vx;
+                    this.y += this.vy;
+                    if (this.x < 0 || this.x > W) this.vx *= -1;
+                    if (this.y < 0 || this.y > H) this.vy *= -1;
+                }
+                draw() {
+                    ctx.beginPath();
+                    ctx.arc(this.x, this.y, this.r, 0, Math.PI * 2);
+                    ctx.fillStyle = `rgba(124,92,252,${this.a})`;
+                    ctx.fill();
+                }
+            }
+            for (let i = 0; i < count; i++) particles.push(new Particle());
+            function animate() {
+                ctx.clearRect(0, 0, W, H);
+                particles.forEach(p => { p.update();
+                    p.draw(); });
+                // 连线
+                for (let i = 0; i < particles.length; i++) {
+                    for (let j = i + 1; j < particles.length; j++) {
+                        const dx = particles[i].x - particles[j].x;
+                        const dy = particles[i].y - particles[j].y;
+                        const dist = Math.sqrt(dx * dx + dy * dy);
+                        if (dist < 100) {
+                            ctx.beginPath();
+                            ctx.moveTo(particles[i].x, particles[i].y);
+                            ctx.lineTo(particles[j].x, particles[j].y);
+                            ctx.strokeStyle = `rgba(124,92,252,${0.15 * (1 - dist / 100)})`;
+                            ctx.lineWidth = 1;
+                            ctx.stroke();
+                        }
+                    }
+                }
+                requestAnimationFrame(animate);
+            }
+            animate();
+            window.addEventListener('resize', () => {
+                W = canvas.width = window.innerWidth;
+                H = canvas.height = window.innerHeight;
+            });
+        })();
+        // ======= 精选视频数据 =======
+        const videoData = [{
+            title: '高cao视频制作新手指南',
+            desc: '从零开始掌握高cao视频制作核心操作，快速上手AI智能剪辑工具。',
+            category: '入门',
+            duration: '12:30',
+            views: '128万',
+            likes: '3.2万',
+            color: 'linear-gradient(135deg,#667eea,#764ba2)',
+            tags: ['教程', '入门'],
+            mainTag: true
+        }, {
+            title: '4K调色全流程实战',
+            desc: '使用高cao视频制作调色引擎完成电影感4K调色，全流程无保留详解。',
+            category: '调色',
+            duration: '18:45',
+            views: '89万',
+            likes: '1.8万',
+            color: 'linear-gradient(135deg,#f093fb,#f5576c)',
+            tags: ['调色', '4K'],
+            mainTag: false
+        }, {
+            title: '短视频快速制作技巧',
+            desc: '3分钟学会用高cao视频制作模版快速产出爆款短视频，效率提升10倍。',
+            category: '技巧',
+            duration: '08:20',
+            views: '256万',
+            likes: '5.6万',
+            color: 'linear-gradient(135deg,#4facfe,#00f2fe)',
+            tags: ['短视频', '效率'],
+            mainTag: false
+        }, {
+            title: '影视级特效合成入门',
+            desc: '高cao视频制作特效库深度解析，带你实现梦幻场景合成与动态追踪。',
+            category: '特效',
+            duration: '22:10',
+            views: '67万',
+            likes: '9.8千',
+            color: 'linear-gradient(135deg,#43e97b,#38f9d7)',
+            tags: ['特效', '进阶'],
+            mainTag: false
+        }, {
+            title: '多机位同步剪辑实操',
+            desc: '多机位素材对齐、切换与音频同步，高cao视频制作多轨协同详解。',
+            category: '进阶',
+            duration: '15:35',
+            views: '45万',
+            likes: '6.7千',
+            color: 'linear-gradient(135deg,#fa709a,#fee140)',
+            tags: ['多机位', '剪辑'],
+            mainTag: false
+        }, {
+            title: '高cao视频制作入门到精通',
+            desc: '一套课程搞定视频制作全流程，从策划到输出一站式学习体验。',
+            category: '综合',
+            duration: '45:00',
+            views: '189万',
+            likes: '4.2万',
+            color: 'linear-gradient(135deg,#a18cd1,#fbc2eb)',
+            tags: ['系统', '教程'],
+            mainTag: true
+        }];
+        const videoGrid = document.getElementById('videoGrid');
+        videoData.forEach((v, i) => {
+            const card = document.createElement('div');
+            card.className = 'video-card fade-in';
+            card.innerHTML = `
+            <div class="video-thumbnail" style="background:${v.color};">
+              <span class="video-category">📂 ${v.category}</span>
+              <div class="play-btn"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></div>
+              <span class="video-duration">${v.duration}</span>
+            </div>
+            <div class="video-info">
+              <h3 class="video-title">${v.title}</h3>
+              <p class="video-desc">${v.desc}</p>
+              <div class="video-meta">
+                <span>▶ ${v.views}</span>
+                <span>👍 ${v.likes}</span>
+              </div>
+              <div class="video-tags">
+                ${v.mainTag ? '<span class="tag-video">★ 主推</span>' : ''}
+                ${v.tags.map(tag => `<span class="tag">${tag}</span>`).join('')}
+              </div>
+            </div>
+          `;
+            videoGrid.appendChild(card);
+        });
+        // ======= 相关资讯数据 =======
+        const newsData = [{
+            title: '高cao视频制作发布全新AI剪辑引擎，智能识别突破技术瓶颈',
+            summary: '新一代AI剪辑引擎通过深度学习算法升级，可自动识别镜头语义与情感节奏，大幅提升成片效率。'
+        }, {
+            title: '2026视频制作趋势报告：8K超高清或成主流标准',
+            summary: '行业调研显示，8K视频制作需求正快速增长，高cao视频制作率先完成全域8K工作流适配。'
+        }, {
+            title: '高cao视频制作携手知名导演推出电影级定制调色模板',
+            summary: '本次合作将电影工业级调色经验融入模板库，用户一键即可获得院线级画面质感。'
+        }, {
+            title: '零基础学视频制作：从脚本到成片的完整流程解析',
+            summary: '本文系统梳理了视频制作全流程关键节点，帮助新手快速建立创作全局观。'
+        }, {
+            title: '高cao视频制作团队荣获2026年度视频技术创新奖',
+            summary: '凭借在AI渲染与分布式计算领域的突出贡献，高cao视频制作技术团队再获行业权威认可。'
+        }, {
+            title: '多平台创作者如何用高cao视频制作实现高效产出',
+            summary: '深度专访三位百万粉创作者，分享他们在短视频、中视频与直播切片领域的高效工作流。'
+        }];
+        // 生成近90天且属于2026年的日期
+        const baseDate = new Date('2026-03-15T10:00:00');
+        const newsDateList = [];
+        for (let i = 0; i < 90; i++) {
+            const d = new Date(baseDate.getTime() - i * 24 * 60 * 60 * 1000);
+            if (d.getFullYear() === 2026) {
+                newsDateList.push(d);
+            }
+        }
+        // 为每条新闻分配日期（倒序）
+        newsData.forEach((n, idx) => {
+            n.date = newsDateList[idx] || newsDateList[newsDateList.length - 1];
+        });
+        const newsGrid = document.getElementById('newsGrid');
+        newsData.slice(0, 6).forEach((n, i) => {
+            const card = document.createElement('div');
+            card.className = 'news-card fade-in';
+            const dateStr = `${n.date.getFullYear()}-${String(n.date.getMonth() + 1).padStart(2, '0')}-${String(n.date.getDate()).padStart(2, '0')}`;
+            card.innerHTML = `
+            <div class="news-date">${dateStr}</div>
+            <h3 class="news-title">${n.title}</h3>
+            <p class="news-summary">${n.summary}</p>
+            <span class="news-link">查看详情 →</span>
+          `;
+            newsGrid.appendChild(card);
+        });
+        // ======= FAQ数据 =======
+        const faqData = [{
+            question: '高cao视频制作在影视行业中的应用有多广泛？',
+            icon: '🎬',
+            answer: [
+                '已服务超过10万影视创作者，覆盖短视频、纪录片、广告与院线级项目。',
+                '参与多部院线电影后期制作，提供调色、特效合成与渲染输出支持。',
+                '被众多头部MCN机构和短视频工作室采用，成为日常创作核心工具。',
+                '支持电影级4K/8K制作标准，满足广电级与数字影院技术要求。',
+                '多次获得行业媒体推荐与技术认证，品牌信誉广受认可。'
+            ]
+        }, {
+            question: '高cao视频制作如何助力短视频创作者高效产出？',
+            icon: '⚡',
+            answer: [
+                '一键生成抖音、快手、视频号等主流平台适配格式与安全框。',
+                'AI自动识别热门节奏和卡点位置，快速生成高质量成片。',
+                '内置海量热门BGM、音效与特效素材库，可直接拖拽使用。',
+                '智能字幕生成支持语音自动识别与多语言翻译。',
+                '多平台一键发布功能，大幅降低多端分发操作成本。'
+            ]
+        }, {
+            question: '高cao视频制作的专业调色引擎有何独特之处？',
+            icon: '🎨',
+            answer: [
+                '内置数千款好莱坞影视级LUT预设，涵盖各类影片风格。',
+                '支持HDR高动态范围调色，明暗细节更加丰富自然。',
+                'AI肤色识别保护功能，精准调色不损伤人物肤质。',
+                '二次调色与局部调色相互独立，灵活控制画面层次。',
+                '实时预览调色效果，所见即所得，大幅减少试错时间。'
+            ]
+        }, {
+            question: '高cao视频制作如何保证大型项目的渲染效率？',
+            icon: '🚀',
+            answer: [
+                '支持分布式渲染集群，多节点并行处理复杂任务。',
+                'GPU/CPU混合加速方案，最大化利用硬件算力。',
+                '智能断点续渲机制，异常中断后可快速恢复渲染进度。',
+                '提供渲染任务优先级调度，合理分配计算资源。',
+                '内置渲染时长预估算法，帮创作者合理规划制作周期。'
+            ]
+        }, {
+            question: '高cao视频制作在音频处理方面有哪些亮点？',
+            icon: '🎵',
+            answer: [
+                'AI智能降噪可有效去除环境噪音与电流杂音。',
+                '自动响度标准化处理，符合各平台音频播发标准。',
+                '多轨音频混音与均衡控制，精细塑造声音质感。',
+                '语音识别自动同步字幕，减少手动打轴时间。',
+                '支持空间音频与环绕声输出，为视频创作带入沉浸声场。'
+            ]
+        }, {
+            question: '高cao视频制作的技术团队背景如何？',
+            icon: '🏆',
+            answer: [
+                '核心成员毕业于清华大学、卡内基梅隆大学等知名学府。',
+                '多位技术专家曾就职于工业光魔、Weta Digital等顶级特效公司。',
+                '团队在视频编码与渲染领域深耕超过十年，积累深厚经验。',
+                '斩获多项国际技术创新奖项，包括视音频工程协会(AES)大奖。',
+                '已申请超过80项视频处理相关核心技术专利。'
+            ]
+        }];
+        const faqContainer = document.getElementById('faqContainer');
+        faqData.forEach((item, i) => {
+            const div = document.createElement('div');
+            div.className = 'faq-item' + (i === 0 ? ' active' : '');
+            div.innerHTML = `
+            <div class="faq-question">
+              <span class="faq-icon">${item.icon}</span>
+              <span style="flex:1;">${item.question}</span>
+              <span class="faq-toggle">▾</span>
+            </div>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                ${item.answer.map(a => `<span class="faq-point">${a}</span>`).join('')}
+              </div>
+            </div>
+          `;
+            faqContainer.appendChild(div);
+            // 手风琴交互
+            const q = div.querySelector('.faq-question');
+            q.addEventListener('click', () => {
+                const isActive = div.classList.contains('active');
+                document.querySelectorAll('.faq-item').forEach(item => item.classList.remove('active'));
+                if (!isActive) div.classList.add('active');
+            });
+        });
+        // ======= 评论数据 =======
+        const commentData = [{
+            nick: '剪辑师小王',
+            time: '2026-03-14 23:12',
+            tag: '热议',
+            tagIcon: '🔥',
+            content: '高cao视频制作真香！AI剪辑省了2小时功夫，太爽了。',
+            likes: 452,
+            replies: 23
+        }, {
+            nick: '阿梦爱追剧',
+            time: '2026-03-14 21:45',
+            tag: '好评',
+            tagIcon: '👍',
+            content: '自动字幕准确率超出预期，双语翻译也扛得住。',
+            likes: 231,
+            replies: 12
+        }, {
+            nick: '老陈视觉',
+            time: '2026-03-14 20:08',
+            tag: '理性',
+            tagIcon: '💡',
+            content: '4K渲染色彩确实精准，比上一版提升明显。',
+            likes: 98,
+            replies: 7
+        }, {
+            nick: '星夜漫剪',
+            time: '2026-03-14 18:30',
+            tag: '热门',
+            tagIcon: '🔥',
+            content: '转场特效库又更新了，新模板太适合做踩点视频。',
+            likes: 768,
+            replies: 41
+        }, {
+            nick: 'Vincent🎬',
+            time: '2026-03-14 16:22',
+            tag: '观点',
+            tagIcon: '🎯',
+            content: '多轨协同功能真的很实用，团队远程配合无压力。',
+            likes: 154,
+            replies: 9
+        }, {
+            nick: '柠檬味小樱',
+            time: '2026-03-14 14:55',
+            tag: '催更',
+            tagIcon: '⏩',
+            content: '跪求出一期高cao视频制作特效进阶教程！',
+            likes: 341,
+            replies: 18
+        }, {
+            nick: '北方的狼',
+            time: '2026-03-14 12:40',
+            tag: '理性',
+            tagIcon: '💡',
+            content: '字幕导出功能再完善些就完美了，目前SRT偶尔有小bug。',
+            likes: 67,
+            replies: 15
+        }, {
+            nick: '追光者',
+            time: '2026-03-14 11:05',
+            tag: '好评',
+            tagIcon: '👍',
+            content: '模板质量真高，随手套一个都很好看。',
+            likes: 189,
+            replies: 6
+        }, {
+            nick: '海边的卡夫卡',
+            time: '2026-03-14 09:48',
+            tag: '讨论',
+            tagIcon: '💬',
+            content: '和PR比，高cao视频制作对于新手确实更友好，拖拽就行。',
+            likes: 523,
+            replies: 36
+        }, {
+            nick: '蘑菇酱',
+            time: '2026-03-13 23:14',
+            tag: '好评',
+            tagIcon: '👍',
+            content: '调色预设真的太专业了，大片感瞬间拉满。',
+            likes: 87,
+            replies: 4
+        }, {
+            nick: '影视小白龙',
+            time: '2026-03-13 22:03',
+            tag: '热门',
+            tagIcon: '🔥',
+            content: '用高cao视频制作完成了第一个完整短片，成就感满满！',
+            likes: 612,
+            replies: 29
+        }, {
+            nick: '耳机里的猫',
+            time: '2026-03-13 20:27',
+            tag: '热议',
+            tagIcon: '🔥',
+            content: '渲染速度比笔记本自带软件快太多了，爱了。',
+            likes: 234,
+            replies: 11
+        }, {
+            nick: '东瀛旅人',
+            time: '2026-03-13 18:30',
+            tag: '观点',
+            tagIcon: '🎯',
+            content: '希望增加更多竖屏模板，做抖音太需要了。',
+            likes: 145,
+            replies: 8
+        }, {
+            nick: '半糖主义',
+            time: '2026-03-13 16:20',
+            tag: '理性',
+            tagIcon: '💡',
+            content: '版权音乐库再扩大点就无敌了，部分热门歌没有。',
+            likes: 56,
+            replies: 3
+        }, {
+            nick: '像素控',
+            time: '2026-03-13 15:02',
+            tag: '好评',
+            tagIcon: '👍',
+            content: '8K预览导出都非常流畅，不吃内存这一点很棒。',
+            likes: 178,
+            replies: 10
+        }, {
+            nick: 'Nova星人',
+            time: '2026-03-13 13:44',
+            tag: '催更',
+            tagIcon: '⏩',
+            content: '求上线AI自动分镜功能，肯定超级好用！',
+            likes: 289,
+            replies: 17
+        }, {
+            nick: '懒猫散步',
+            time: '2026-03-13 12:11',
+            tag: '热议',
+            tagIcon: '🔥',
+            content: '团队版价格合理，性价比比Adobe高不少。',
+            likes: 321,
+            replies: 20
+        }, {
+            nick: '森林小鹿',
+            time: '2026-03-13 10:30',
+            tag: '好评',
+            tagIcon: '👍',
+            content: '新手引导做得很好，第一次做视频就成功了。',
+            likes: 92,
+            replies: 5
+        }, {
+            nick: 'Jason/剪辑',
+            time: '2026-03-13 09:15',
+            tag: '讨论',
+            tagIcon: '💬',
+            content: '导出格式丰富，甲方要什么格式我都能给，省心。',
+            likes: 210,
+            replies: 13
+        }, {
+            nick: '浮生若梦',
+            time: '2026-03-12 23:50',
+            tag: '理性',
+            tagIcon: '💡',
+            content: '偶尔会有预览卡顿，不过更新后好多了。',
+            likes: 45,
+            replies: 6
+        }, {
+            nick: '夏日晚风',
+            time: '2026-03-12 22:18',
+            tag: '热门',
+            tagIcon: '🔥',
+            content: '音频降噪功能救我大命！户外录音完美清理。',
+            likes: 534,
+            replies: 22
+        }, {
+            nick: 'Gavin_Wong',
+            time: '2026-03-12 20:36',
+            tag: '观点',
+            tagIcon: '🎯',
+            content: '希望官方出Linux版本，很多工作室都在用。',
+            likes: 67,
+            replies: 8
+        }, {
+            nick: '苏苏爱剪辑',
+            time: '2026-03-12 19:04',
+            tag: '好评',
+            tagIcon: '👍',
+            content: '客服响应很快，夜间也有真人服务，很暖心。',
+            likes: 43,
+            replies: 2
+        }, {
+            nick: '夜航西飞',
+            time: '2026-03-12 17:39',
+            tag: '讨论',
+            tagIcon: '💬',
+            content: '和达芬奇相比，高cao视频制作的调色更上手。',
+            likes: 198,
+            replies: 16
+        }, {
+            nick: 'Momo酱',
+            time: '2026-03-12 16:03',
+            tag: '理性',
+            tagIcon: '💡',
+            content: '习惯了快捷键后用着超顺手，效率大大提升。',
+            likes: 76,
+            replies: 4
+        }, {
+            nick: '极光下的夜',
+            time: '2026-03-12 14:27',
+            tag: '热议',
+            tagIcon: '🔥',
+            content: '看了教程视频直接入手，完全改变了我对国产剪辑软件的看法。',
+            likes: 356,
+            replies: 19
+        }, {
+            nick: 'YOLO剪辑组',
+            time: '2026-03-12 13:00',
+            tag: '催更',
+            tagIcon: '⏩',
+            content: '啥时候支持AR特效？想要虚拟偶像的表情捕捉。',
+            likes: 121,
+            replies: 9
+        }, {
+            nick: '樱桃小丸子',
+            time: '2026-03-12 11:16',
+            tag: '好评',
+            tagIcon: '👍',
+            content: '第一次感受到剪辑可以不熬夜，自动保存很稳。',
+            likes: 88,
+            replies: 3
+        }, {
+            nick: '大龙写剧本',
+            time: '2026-03-12 09:22',
+            tag: '观点',
+            tagIcon: '🎯',
+            content: '分镜故事板功能赞，编剧直接在里面画脚本了。',
+            likes: 145,
+            replies: 7
+        }, {
+            nick: 'Aurora',
+            time: '2026-03-11 23:58',
+            tag: '热门',
+            tagIcon: '🔥',
+            content: '和团队一起做项目再也不用来回传文件了。',
+            likes: 432,
+            replies: 25
+        }, {
+            nick: '胶片迷',
+            time: '2026-03-11 22:14',
+            tag: '理性',
+            tagIcon: '💡',
+            content: '胶片模拟效果很棒，很有复古质感。',
+            likes: 93,
+            replies: 5
+        }, {
+            nick: '小夫也太惨了',
+            time: '2026-03-11 20:40',
+            tag: '好评',
+            tagIcon: '👍',
+            content: '转场特效随便一个都很好看，再也不怕做PPT视频了。',
+            likes: 267,
+            replies: 12
+        }, {
+            nick: '加勒比海带',
+            time: '2026-03-11 19:12',
+            tag: '讨论',
+            tagIcon: '💬',
+            content: '实测同一素材，高cao视频制作输出文件更小画质却更好。',
+            likes: 178,
+            replies: 14
+        }, {
+            nick: '一只快乐的猪',
+            time: '2026-03-11 17:33',
+            tag: '催更',
+            tagIcon: '⏩',
+            content: '求上线自动横转竖的AI构图功能！',
+            likes: 203,
+            replies: 11
+        }, {
+            nick: '追风少年',
+            time: '2026-03-11 15:50',
+            tag: '热议',
+            tagIcon: '🔥',
+            content: 'UGC社区里面的大佬作品太强了，学到了很多。',
+            likes: 156,
+            replies: 9
+        }, {
+            nick: '唐吉可德',
+            time: '2026-03-11 14:28',
+            tag: '理性',
+            tagIcon: '💡',
+            content: 'AI剪辑在某些场景下有点机械，但胜在速度快。',
+            likes: 64,
+            replies: 6
+        }, {
+            nick: '刘大猫',
+            time: '2026-03-11 12:40',
+            tag: '好评',
+            tagIcon: '👍',
+            content: '客户看到成片直接夸高级，妥妥的接单利器。',
+            likes: 389,
+            replies: 21
+        }, {
+            nick: 'Rina_Design',
+            time: '2026-03-11 10:35',
+            tag: '观点',
+            tagIcon: '🎯',
+            content: 'UI比上一代好看太多，深色模式长时间剪辑不刺眼。',
+            likes: 102,
+            replies: 5
+        }, {
+            nick: '海豚不睡觉',
+            time: '2026-03-11 09:00',
+            tag: '讨论',
+            tagIcon: '💬',
+            content: '用高cao视频制作完成了我的毕设短片，答辩顺利通过！',
+            likes: 876,
+            replies: 34
+        }, {
+            nick: '星河长明',
+            time: '2026-03-10 23:20',
+            tag: '好评',
+            tagIcon: '👍',
+            content: '售后电话响应很专业，一步一步教我解决了渲染。',
+            likes: 76,
+            replies: 3
+        }, {
+            nick: '三土学长',
+            time: '2026-03-10 21:45',
+            tag: '热门',
+            tagIcon: '🔥',
+            content: 'B站很多UP主在用高cao视频制作，确实有东西。',
+            likes: 298,
+            replies: 15
+        }, {
+            nick: '可莉安',
+            time: '2026-03-10 20:12',
+            tag: '理性',
+            tagIcon: '💡',
+            content: '偶尔闪退一下，希望稳定性再加强，总体满意。',
+            likes: 54,
+            replies: 9
+        }, {
+            nick: '疯帽子先生',
+            time: '2026-03-10 18:33',
+            tag: '热议',
+            tagIcon: '🔥',
+            content: '内置素材库简直宝藏，特别是标题动画。',
+            likes: 345,
+            replies: 16
+        }, {
+            nick: '远方的田野',
+            time: '2026-03-10 16:40',
+            tag: '好评',
+            tagIcon: '👍',
+            content: '项目向导很贴心，从新建到导出都很顺畅。',
+            likes: 81,
+            replies: 2
+        }, {
+            nick: '九尾狐阿狸',
+            time: '2026-03-10 15:00',
+            tag: '观点',
+            tagIcon: '🎯',
+            content: '如果插件生态再丰富一点，真的可以完全替代PR。',
+            likes: 167,
+            replies: 13
+        }, {
+            nick: '凯文不会飞',
+            time: '2026-03-10 13:28',
+            tag: '催更',
+            tagIcon: '⏩',
+            content: '希望增加AI旁白配音功能，懒人福音啊！',
+            likes: 234,
+            replies: 12
+        }, {
+            nick: 'Mandy_lin',
+            time: '2026-03-10 11:02',
+            tag: '讨论',
+            tagIcon: '💬',
+            content: '用高cao视频制作剪Vlog太方便了，手机端也能操作。',
+            likes: 119,
+            replies: 7
+        }, {
+            nick: '绿野仙踪',
+            time: '2026-03-10 09:20',
+            tag: '理性',
+            tagIcon: '💡',
+            content: '学习成本低是真的，看一遍官方教程就上瘾了。',
+            likes: 88,
+            replies: 4
+        }, {
+            nick: '呆毛王',
+            time: '2026-03-09 22:10',
+            tag: '好评',
+            tagIcon: '👍',
+            content: '更新速度快，每次都有新惊喜。',
+            likes: 72,
+            replies: 1
+        }];
+        // 渲染评论（时间倒序）
+        const commentList = document.getElementById('commentList');
+        // 给评论数据补充随机时间戳并排序
+        const baseTime = new Date('2026-03-15T10:00:00').getTime();
+        commentData.forEach((c, i) => {
+            // 用已有time字符串转为时间戳
+            c.timestamp = new Date(c.time.replace(/-/g, '/')).getTime();
+        });
+        commentData.sort((a, b) => b.timestamp - a.timestamp);
+        commentData.forEach(c => {
+            const item = document.createElement('div');
+            item.className = 'comment-item';
+            const avatarChar = c.nick.charAt(0);
+            const tagIcon = c.tagIcon || '💬';
+            item.innerHTML = `
+            <div class="comment-user-row">
+              <div class="comment-avatar">${avatarChar}</div>
+              <span class="comment-nickname">${c.nick}</span>
+              <span class="comment-time">${c.time}</span>
+            </div>
+            <div class="comment-tag-row">
+              <span class="comment-tag">${tagIcon} ${c.tag}</span>
+            </div>
+            <p class="comment-content">${c.content}</p>
+            <div class="comment-actions">
+              <span class="action">💬 回复</span>
+              <span class="action">👍 ${c.likes}</span>
+              <span class="action">💬 ${c.replies}</span>
+            </div>
+          `;
+            commentList.appendChild(item);
+        });
+        // ======= 滚动淡入动画 & 环形仪表盘 =======
+        const fadeEls = document.querySelectorAll('.fade-in');
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, { threshold: 0.15 });
+        fadeEls.forEach(el => observer.observe(el));
+        // 环形仪表盘动画
+        const gaugeBar = document.getElementById('gaugeBar');
+        if (gaugeBar) {
+            let progress = 0;
+            setInterval(() => {
+                progress = 65 + Math.random() * 20;
+                const dash = 314 - (314 * progress / 100);
+                gaugeBar.style.strokeDashoffset = dash;
+            }, 2000);
+        }
+    </script>
+    <!-- ==================== 结构化数据 JSON-LD ==================== -->
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [{
+                "@type": "Question",
+                "name": "高cao视频制作在影视行业中的应用有多广泛？",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "已服务超过10万影视创作者，覆盖短视频、纪录片、广告与院线级项目。参与多部院线电影后期制作，提供调色、特效合成与渲染输出支持。被众多头部MCN机构和短视频工作室采用，成为日常创作核心工具。支持电影级4K/8K制作标准，满足广电级与数字影院技术要求。多次获得行业媒体推荐与技术认证。"
+                }
+            }, {
+                "@type": "Question",
+                "name": "高cao视频制作如何助力短视频创作者高效产出？",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "一键生成抖音、快手、视频号等主流平台适配格式与安全框。AI自动识别热门节奏和卡点位置，快速生成高质量成片。内置海量热门BGM、音效与特效素材库。智能字幕生成支持语音自动识别与多语言翻译。多平台一键发布功能，大幅降低多端分发操作成本。"
+                }
+            }, {
+                "@type": "Question",
+                "name": "高cao视频制作的专业调色引擎有何独特之处？",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "内置数千款好莱坞影视级LUT预设，涵盖各类影片风格。支持HDR高动态范围调色，明暗细节更加丰富自然。AI肤色识别保护功能，精准调色不损伤人物肤质。二次调色与局部调色相互独立，灵活控制画面层次。实时预览调色效果，所见即所得。"
+                }
+            }, {
+                "@type": "Question",
+                "name": "高cao视频制作如何保证大型项目的渲染效率？",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "支持分布式渲染集群，多节点并行处理复杂任务。GPU/CPU混合加速方案，最大化利用硬件算力。智能断点续渲机制，异常中断后可快速恢复渲染进度。提供渲染任务优先级调度，合理分配计算资源。内置渲染时长预估算法，帮创作者合理规划制作周期。"
+                }
+            }, {
+                "@type": "Question",
+                "name": "高cao视频制作在音频处理方面有哪些亮点？",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "AI智能降噪可有效去除环境噪音与电流杂音。自动响度标准化处理，符合各平台音频播发标准。多轨音频混音与均衡控制，精细塑造声音质感。语音识别自动同步字幕，减少手动打轴时间。支持空间音频与环绕声输出，为视频创作带入沉浸声场。"
+                }
+            }, {
+                "@type": "Question",
+                "name": "高cao视频制作的技术团队背景如何？",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "核心成员毕业于清华大学、卡内基梅隆大学等知名学府。多位技术专家曾就职于工业光魔、Weta Digital等顶级特效公司。团队在视频编码与渲染领域深耕超过十年，积累深厚经验。斩获多项国际技术创新奖项。已申请超过80项视频处理相关核心技术专利。"
+                }
+            }]
+        }
+    </script>
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "VideoObject",
+            "name": "高cao视频制作精选教程合辑",
+            "description": "高cao视频制作平台精选视频教程，覆盖新手入门、4K调色、特效合成与多机位剪辑等核心技能。",
+            "thumbnailUrl": "https://example.com/thumbnail.jpg",
+            "uploadDate": "2026-01-15T10:00:00+08:00",
+            "duration": "PT2H15M",
+            "interactionStatistic": {
+                "@type": "InteractionCounter",
+                "interactionType": { "@type": "WatchAction" },
+                "userInteractionCount": 1280000
+            }
+        }
+    </script>
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "Article",
+            "headline": "高cao视频制作2026年度资讯全览",
+            "description": "掌握高cao视频制作最新产品动态、行业技术趋势与创作者实战经验分享。",
+            "author": { "@type": "Organization", "name": "GCao Studio" },
+            "publisher": { "@type": "Organization", "name": "高cao视频制作" },
+            "datePublished": "2026-03-01T09:00:00+08:00",
+            "dateModified": "2026-03-15T09:00:00+08:00"
+        }
+    </script>
+</body>
+</html>
